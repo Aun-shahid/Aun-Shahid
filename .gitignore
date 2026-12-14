@@ -1,2 +1,7 @@
 node_modules
 .env
+# Private client project notes (not for the public repo)
+Projects/
+
+# Scholarship and admissions tracking (personal, not for the public repo)
+Applications/
